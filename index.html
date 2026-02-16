@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>GITONGA BUREAU - Professional Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="Logo design.png" alt="GITONGA BUREAU" class="logo">
+                <span class="company-name">GITONGA BUREAU</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Professional Services You Can Trust</h1>
+            <p>Your one-stop solution for house help services, real estate, land sales, and security solutions</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn-primary">Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card" style="background: url('house-help.png') center/cover no-repeat;">
+                    <div class="service-overlay"></div>
+                    <div class="service-logo-watermark">
+                        <img src="Logo design.png" alt="GITONGA BUREAU" class="service-watermark">
+                    </div>
+                    <div class="service-content">
+                        <h3>House Help Services</h3>
+                        <p>Connect with reliable house help professionals or find your next opportunity</p>
+                        <div class="service-actions">
+                            <button class="btn-outline" onclick="openModal('househelp-apply')">Apply for Job</button>
+                            <button class="btn-outline" onclick="openModal('househelp-request')">Request a Househelp</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card" style="background: url('house-sales.png') center/cover no-repeat;">
+                    <div class="service-overlay"></div>
+                    <div class="service-logo-watermark">
+                        <img src="Logo design.png" alt="GITONGA BUREAU" class="service-watermark">
+                    </div>
+                    <div class="service-content">
+                        <h3>House Sales</h3>
+
+                        <p>Buy or sell residential properties with our expert real estate services</p>
+                        <div class="service-actions">
+                            <button class="btn-outline" onclick="openModal('house-sell')">Sell House</button>
+                            <button class="btn-outline" onclick="openModal('house-buy')">Buy House</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card" style="background: url('land-sale.png') center/cover no-repeat;">
+                    <div class="service-overlay"></div>
+                    <div class="service-logo-watermark">
+                        <img src="Logo design.png" alt="GITONGA BUREAU" class="service-watermark">
+                    </div>
+                    <div class="service-content">
+                        <h3>Land Sales</h3>
+                        <p>Premium land parcels for residential and commercial development</p>
+                        <div class="service-actions">
+                            <button class="btn-outline" onclick="openModal('land-sell')">Sell Land</button>
+                            <button class="btn-outline" onclick="openModal('land-buy')">Buy Land</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card" style="background: url('security.png') center/cover no-repeat;">
+                    <div class="service-overlay"></div>
+                    <div class="service-logo-watermark">
+                        <img src="Logo design.png" alt="GITONGA BUREAU" class="service-watermark">
+                    </div>
+                    <div class="service-content">
+                        <h3>Security Services</h3>
+                        <p>Comprehensive security solutions for homes and businesses</p>
+                        <div class="service-actions">
+                            <button class="btn-outline" onclick="openModal('security-request')">Request Security</button>
+                            <button class="btn-outline" onclick="openModal('security-apply')">Join Our Team</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card" style="background: url('mama fua.png') center/cover no-repeat;">
+                    <div class="service-overlay"></div>
+                    <div class="service-logo-watermark">
+                        <img src="Logo design.png" alt="GITONGA BUREAU" class="service-watermark">
+                    </div>
+                    <div class="service-content">
+                        <h3>Mama Fua Services</h3>
+                        <p>Professional laundry and washing services for your clothes and linens</p>
+                        <div class="service-actions">
+                            <button class="btn-outline" onclick="openModal('mamafua-request')">Request Service</button>
+                            <button class="btn-outline" onclick="openModal('mamafua-apply')">Join Our Team</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card" style="background: url('gas.png') center/cover no-repeat;">
+                    <div class="service-overlay"></div>
+                    <div class="service-logo-watermark">
+                        <img src="Logo design.png" alt="GITONGA BUREAU" class="service-watermark">
+                    </div>
+                    <div class="service-content">
+                        <h3>Gas Services</h3>
+                        <p>Gas refilling and gas cylinder sales for your home or business</p>
+                        <div class="service-actions">
+                            <button class="btn-outline" onclick="openModal('gas-refill')">Refill Gas</button>
+                            <button class="btn-outline" onclick="openModal('gas-buy')">Buy Gas</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About GITONGA BUREAU</h2>
+                    <p>We are a trusted professional services company dedicated to connecting people with quality services. From house help placement to real estate transactions and security solutions, we maintain the highest standards of professionalism and reliability.</p>
+                    
+                    <!-- Vision & Mission -->
+                    <div class="vision-mission">
+                        <div class="vision">
+                            <div class="vm-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <h3>Our Vision</h3>
+                            <p>To be Kenya's leading professional services bureau, creating trusted connections between service providers and clients across all sectors.</p>
+                        </div>
+                        <div class="mission">
+                            <div class="vm-icon">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <h3>Our Mission</h3>
+                            <p>To provide reliable, professional services that enhance lives through quality house help, secure real estate transactions, prime land deals, and comprehensive security solutions.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat">
+                            <h3>1000+</h3>
+                            <p>Successful Placements</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <div class="phone-options">
+                                <a href="tel:+254742161598" class="phone-link">
+                                    <i class="fas fa-phone"></i> Call: 0742 161 598
+                                </a>
+                                <a href="https://wa.me/254742161598" class="whatsapp-link" target="_blank">
+                                    <i class="fab fa-whatsapp"></i> WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:martingitonga251@gmail.com">martingitonga251@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+<p>Kinoo, Kenya</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <input type="text" name="contact_name" placeholder="Your Name" required>
+                    <input type="email" name="contact_email" placeholder="Your Email" required>
+                    <input type="tel" name="contact_phone" placeholder="Your Phone">
+                    <select name="contact_service" required>
+                        <option value="">Select Service</option>
+                        <option value="House Help">House Help</option>
+                        <option value="Real Estate">Real Estate</option>
+                        <option value="Security">Security</option>
+                        <option value="Mama Fua">Mama Fua</option>
+                        <option value="Gas Services">Gas Services</option>
+                    </select>
+                    <textarea name="contact_message" placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="Logo design.png" alt="GITONGA BUREAU" class="footer-logo">
+                    <h3 class="footer-company-name">GITONGA BUREAU</h3>
+                    <p>Professional services you can trust</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">House Help</a></li>
+                        <li><a href="#services">Real Estate</a></li>
+                        <li><a href="#services">Land Sales</a></li>
+                        <li><a href="#services">Security</a></li>
+                        <li><a href="#services">Mama Fua</a></li>
+                        <li><a href="#services">Gas Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <div class="footer-phone">
+                        <a href="tel:+254742161598" class="phone-link">
+                            <i class="fas fa-phone"></i> 0742 161 598
+                        </a>
+                        <a href="https://wa.me/254742161598" class="whatsapp-link" target="_blank">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                    <a href="mailto:martingitonga251@gmail.com" class="btn-outline" style="display: inline-block; text-decoration: none; margin-top: 10px; color: white; border-color: white; background: transparent;">EMAIL US</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GITONGA BUREAU. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="modal-overlay" class="modal-overlay" onclick="closeModal()">
+        <div class="modal" onclick="event.stopPropagation()">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modal-content"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Debug script for live environment
+        console.log('Site loaded:', window.location.href);
+        console.log('Script loaded:', typeof handleFormSubmission);
+        
+        // Test Basin.io connectivity
+        fetch('https://usebasin.com/f/04881e2405bb', {method: 'HEAD'})
+            .then(() => console.log('Basin.io reachable'))
+            .catch(e => console.error('Basin.io blocked:', e));
+    </script>
+</body>
+</html>
